@@ -1,0 +1,17 @@
+{
+  "name": "agentcash-demo",
+  "version": "1.0.0",
+  "description": "AgentCash x402 demo — consuming delu agent services with USDC micropayments",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js",
+    "discover": "node discover.js"
+  },
+  "dependencies": {
+    "viem": "^2.21.26"
+  },
+  "keywords": ["agentcash", "x402", "usdc", "base", "agent", "micropayments"],
+  "license": "MIT"
+}
